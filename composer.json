@@ -1,5 +1,5 @@
 {
-  "name": "qbil-software/openexchangerates",
+  "name": "tcdev/openexchangerates",
   "description": "OpenExchangeRates PHP client. Open Exchange Rates provides a simple, lightweight and portable JSON API with live and historical foreign exchange rates",
   "type": "library",
   "require": {
